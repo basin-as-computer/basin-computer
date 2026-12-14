@@ -2,7 +2,7 @@
 
 流量・雨量などの観測履歴から将来値を予測するPython SDKと、結果を比較するWeb画面です。アルファ版のためAPIは変更される場合があります。
 
-[合成データのデモを開く](https://mopinfish.github.io/basin-computer-oss/)
+[合成データのデモを開く](https://basin-as-computer.github.io/basin-computer/)
 
 ## この公開版に含まれるもの
 
@@ -18,8 +18,8 @@
 Python 3.10以上が必要です。PyPIへの公開はまだ行っていません。
 
 ```sh
-git clone https://github.com/mopinfish/basin-computer-oss.git
-cd basin-computer-oss
+git clone https://github.com/basin-as-computer/basin-computer.git
+cd basin-computer
 python -m venv .venv
 . .venv/bin/activate
 python -m pip install './packages/basin-rc[validation]'
